@@ -5,14 +5,16 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>UPEI Solar Car Team</title>
   <meta name="description" content="UPEI Solar Car Team — designing and building an innovative solar-powered endurance race car." />
+  <link rel="icon" href="assets/img/logo.png" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
-<body>
+<body class="home">
 
 <header class="nav">
   <div class="container nav-inner">
     <a class="brand" href="index.html" aria-label="Home">
       <img src="assets/img/logo.png" alt="UPEI Solar Car Team logo" />
+      <span class="brand-text">UPEI Solar Car Team</span>
     </a>
 
     <nav class="nav-links" aria-label="Primary navigation">
@@ -24,8 +26,8 @@
     </nav>
 
     <div class="nav-cta">
-      <a class="btn ghost" href="sponsors.html">Sponsor Us</a>
-      <a class="btn primary" href="contact.html">Join</a>
+      <a class="btn ghost" href="sponsors.html#sponsor-form">Sponsor Us</a>
+      <a class="btn primary" href="https://discord.gg/qpEyJxwX" target="_blank" rel="noreferrer">Join</a>
       <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobilePanel">
         <span></span><span></span><span></span>
       </button>
@@ -40,8 +42,8 @@
       <a class="mobile-link" href="sponsors.html">Sponsors</a>
       <a class="mobile-link" href="contact.html">Contact</a>
       <div class="mobile-actions">
-        <a class="btn ghost" href="sponsors.html">Sponsor Us</a>
-        <a class="btn primary" href="contact.html">Join</a>
+        <a class="btn ghost" href="sponsors.html#sponsor-form">Sponsor Us</a>
+        <a class="btn primary" href="https://discord.gg/qpEyJxwX" target="_blank" rel="noreferrer">Join</a>
       </div>
     </div>
   </div>
@@ -57,10 +59,13 @@
           We’re a multidisciplinary group of students and faculty dedicated to designing and building an innovative
           solar-powered endurance race car for competitions around the world.
         </p>
+
         <div class="hero-actions">
-          <a class="btn primary" href="contact.html">Get Involved</a>
+          <a class="btn primary" href="https://discord.gg/qpEyJxwX" target="_blank" rel="noreferrer">Join on Discord</a>
+          <a class="btn" href="https://instagram.com/upei_sct" target="_blank" rel="noreferrer">Instagram</a>
           <a class="btn" href="about.html">Learn More</a>
         </div>
+
         <div class="chips">
           <span class="chip">Hands-on design</span>
           <span class="chip">Real sponsors</span>
@@ -72,7 +77,11 @@
         <div class="hero-img">
           <img src="assets/img/hero.jpg" alt="Solar car team build" onerror="this.style.display='none'">
           <div class="scanlines" aria-hidden="true"></div>
+          <div class="hero-logo" aria-hidden="true">
+            <img src="assets/img/logo.png" alt="">
+          </div>
         </div>
+
         <div class="hero-meta">
           <div class="meta-grid">
             <div class="meta">
@@ -102,21 +111,20 @@
       <p class="kicker reveal">Solar + vehicle systems</p>
       <h2 class="h2 reveal">A race car built like a living power system.</h2>
       <p class="p reveal">
-        This is where we show off the “cool” stuff: solar energy capture, battery management, and telemetry.
-        (We’ll replace these placeholders with real specs as you generate them.)
+        Solar energy capture, battery management, and telemetry—built to compete, built to last.
       </p>
 
       <div class="tech-grid">
         <div class="card tech reveal">
           <div class="badge"><span class="pulse"></span> Solar Array</div>
           <h3>Energy capture in real time</h3>
-          <p>High-efficiency panels feeding the car while you drive, optimized for endurance conditions.</p>
+          <p>High-efficiency panels feeding the car while driving, optimized for endurance.</p>
         </div>
 
         <div class="card tech reveal">
           <div class="badge"><span class="pulse"></span> Battery & BMS</div>
           <h3>Smart storage & safety</h3>
-          <p>Battery management for safe charging/discharging, thermal monitoring, and reliability.</p>
+          <p>Battery management for safe power delivery, thermal monitoring, and reliability.</p>
         </div>
 
         <div class="card tech reveal">
@@ -129,9 +137,23 @@
       <div class="callout reveal">
         <div>
           <div class="title">Want to support the build?</div>
-          <div class="sub">Sponsorships empower us to design, build, and represent PEI on the international stage.</div>
+          <div class="sub">Sponsorships fund the car, travel, tools, and the full program.</div>
         </div>
-        <a class="btn primary" href="sponsors.html">See Sponsorship Tiers</a>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a class="btn primary" href="sponsors.html#sponsor-form">Sponsor Us</a>
+          <a class="btn" href="assets/docs/partnership-package.pdf" target="_blank" rel="noreferrer">View Package</a>
+        </div>
+      </div>
+
+      <div class="callout reveal">
+        <div>
+          <div class="title">Join the team</div>
+          <div class="sub">Engineering, software, business, outreach — everyone’s welcome.</div>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a class="btn primary" href="https://discord.gg/qpEyJxwX" target="_blank" rel="noreferrer">Join on Discord</a>
+          <a class="btn" href="https://instagram.com/upei_sct" target="_blank" rel="noreferrer">Instagram</a>
+        </div>
       </div>
     </div>
   </section>

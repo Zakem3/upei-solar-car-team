@@ -4,27 +4,35 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Our Team — UPEI Solar Car Team</title>
+  <link rel="icon" href="assets/img/logo.png" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
+
 <header class="nav">
   <div class="container nav-inner">
-    <a class="brand" href="index.html"><img src="assets/img/logo.png" alt="UPEI Solar Car Team logo" /></a>
-    <nav class="nav-links">
+    <a class="brand" href="index.html" aria-label="Home">
+      <img src="assets/img/logo.png" alt="UPEI Solar Car Team logo" />
+      <span class="brand-text">UPEI Solar Car Team</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary navigation">
       <a data-nav href="index.html">Home</a>
       <a data-nav href="about.html">About</a>
       <a data-nav href="team.html">Our Team</a>
       <a data-nav href="sponsors.html">Sponsors</a>
       <a data-nav href="contact.html">Contact</a>
     </nav>
+
     <div class="nav-cta">
-      <a class="btn ghost" href="sponsors.html">Sponsor Us</a>
-      <a class="btn primary" href="contact.html">Join</a>
+      <a class="btn ghost" href="sponsors.html#sponsor-form">Sponsor Us</a>
+      <a class="btn primary" href="https://discord.gg/qpEyJxwX" target="_blank" rel="noreferrer">Join</a>
       <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobilePanel">
         <span></span><span></span><span></span>
       </button>
     </div>
   </div>
+
   <div class="mobile-panel" id="mobilePanel" hidden>
     <div class="container mobile-panel-inner">
       <a class="mobile-link" href="index.html">Home</a>
@@ -32,6 +40,10 @@
       <a class="mobile-link" href="team.html">Our Team</a>
       <a class="mobile-link" href="sponsors.html">Sponsors</a>
       <a class="mobile-link" href="contact.html">Contact</a>
+      <div class="mobile-actions">
+        <a class="btn ghost" href="sponsors.html#sponsor-form">Sponsor Us</a>
+        <a class="btn primary" href="https://discord.gg/qpEyJxwX" target="_blank" rel="noreferrer">Join</a>
+      </div>
     </div>
   </div>
 </header>
@@ -41,14 +53,14 @@
     <div class="container">
       <p class="kicker reveal">Our team</p>
       <h1 class="h1 reveal">Meet the builders</h1>
-      <p class="p reveal">Swap in real headshots + roles as you upload them.</p>
+      <p class="p reveal">The team who is building UPEI's first solar car program.</p>
 
       <div class="grid three">
         <article class="card person reveal">
           <div class="photo"><img src="assets/img/team-1.jpg" alt="Team member" onerror="this.style.display='none'"></div>
           <div class="body">
-            <div class="name">Name</div>
-            <div class="role">Role</div>
+            <div class="name">Tyson Ashton-Losee</div>
+            <div class="role">President</div>
             <div class="bio">Short 1–2 sentence bio.</div>
           </div>
         </article>
@@ -56,8 +68,8 @@
         <article class="card person reveal">
           <div class="photo"><img src="assets/img/team-2.jpg" alt="Team member" onerror="this.style.display='none'"></div>
           <div class="body">
-            <div class="name">Name</div>
-            <div class="role">Role</div>
+            <div class="name">Zachary Zakem</div>
+            <div class="role">Vice-President</div>
             <div class="bio">Short 1–2 sentence bio.</div>
           </div>
         </article>
@@ -65,8 +77,26 @@
         <article class="card person reveal">
           <div class="photo"><img src="assets/img/team-3.jpg" alt="Team member" onerror="this.style.display='none'"></div>
           <div class="body">
-            <div class="name">Name</div>
-            <div class="role">Role</div>
+            <div class="name">Ella Dennis</div>
+            <div class="role">Treasurer</div>
+            <div class="bio">Short 1–2 sentence bio.</div>
+          </div>
+        </article>
+
+        <article class="card person reveal">
+          <div class="photo"><img src="assets/img/team-4.jpg" alt="Team member" onerror="this.style.display='none'"></div>
+          <div class="body">
+            <div class="name">Alice Gladstone</div>
+            <div class="role">Sponsorship Director</div>
+            <div class="bio">Short 1–2 sentence bio.</div>
+          </div>
+        </article>
+
+        <article class="card person reveal">
+          <div class="photo"><img src="assets/img/team-5.jpg" alt="Team member" onerror="this.style.display='none'"></div>
+          <div class="body">
+            <div class="name">Ghid Dheyab</div>
+            <div class="role">Outreach Lead</div>
             <div class="bio">Short 1–2 sentence bio.</div>
           </div>
         </article>
@@ -75,9 +105,12 @@
       <div class="callout reveal">
         <div>
           <div class="title">Want to join the team?</div>
-          <div class="sub">Engineering, CS, business, design, media, and operations.</div>
+          <div class="sub">Join Discord or message us on Instagram.</div>
         </div>
-        <a class="btn primary" href="contact.html">Contact Us</a>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a class="btn primary" href="https://discord.gg/qpEyJxwX" target="_blank" rel="noreferrer">Discord</a>
+          <a class="btn" href="https://instagram.com/upei_sct" target="_blank" rel="noreferrer">Instagram</a>
+        </div>
       </div>
     </div>
   </section>
