@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>UPEI Solar Car Team</title>
+  <meta name="description" content="UPEI Solar Car Team — designing and building an innovative solar-powered endurance race car." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html" aria-label="Home">
+      <img src="assets/img/logo.png" alt="UPEI Solar Car Team logo" />
+    </a>
+
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a data-nav href="index.html">Home</a>
+      <a data-nav href="about.html">About</a>
+      <a data-nav href="team.html">Our Team</a>
+      <a data-nav href="sponsors.html">Sponsors</a>
+      <a data-nav href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-cta">
+      <a class="btn ghost" href="sponsors.html">Sponsor Us</a>
+      <a class="btn primary" href="contact.html">Join</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobilePanel">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-panel" id="mobilePanel" hidden>
+    <div class="container mobile-panel-inner">
+      <a class="mobile-link" href="index.html">Home</a>
+      <a class="mobile-link" href="about.html">About</a>
+      <a class="mobile-link" href="team.html">Our Team</a>
+      <a class="mobile-link" href="sponsors.html">Sponsors</a>
+      <a class="mobile-link" href="contact.html">Contact</a>
+      <div class="mobile-actions">
+        <a class="btn ghost" href="sponsors.html">Sponsor Us</a>
+        <a class="btn primary" href="contact.html">Join</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="reveal">
+        <p class="kicker">Student-led • Engineering • Sustainability</p>
+        <h1 class="h1">Building PEI’s solar-powered endurance race car.</h1>
+        <p class="lead">
+          We’re a multidisciplinary group of students and faculty dedicated to designing and building an innovative
+          solar-powered endurance race car for competitions around the world.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="contact.html">Get Involved</a>
+          <a class="btn" href="about.html">Learn More</a>
+        </div>
+        <div class="chips">
+          <span class="chip">Hands-on design</span>
+          <span class="chip">Real sponsors</span>
+          <span class="chip">Competition-ready</span>
+        </div>
+      </div>
+
+      <aside class="card hero-card reveal">
+        <div class="hero-img">
+          <img src="assets/img/hero.jpg" alt="Solar car team build" onerror="this.style.display='none'">
+          <div class="scanlines" aria-hidden="true"></div>
+        </div>
+        <div class="hero-meta">
+          <div class="meta-grid">
+            <div class="meta">
+              <div class="label">Competition</div>
+              <div class="value">Formula Sun Grand Prix</div>
+            </div>
+            <div class="meta">
+              <div class="label">Format</div>
+              <div class="value">800 km • 3 days</div>
+            </div>
+            <div class="meta">
+              <div class="label">Focus</div>
+              <div class="value">Handling • braking • acceleration</div>
+            </div>
+            <div class="meta">
+              <div class="label">Based in</div>
+              <div class="value">UPEI • PEI, Canada</div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p class="kicker reveal">Solar + vehicle systems</p>
+      <h2 class="h2 reveal">A race car built like a living power system.</h2>
+      <p class="p reveal">
+        This is where we show off the “cool” stuff: solar energy capture, battery management, and telemetry.
+        (We’ll replace these placeholders with real specs as you generate them.)
+      </p>
+
+      <div class="tech-grid">
+        <div class="card tech reveal">
+          <div class="badge"><span class="pulse"></span> Solar Array</div>
+          <h3>Energy capture in real time</h3>
+          <p>High-efficiency panels feeding the car while you drive, optimized for endurance conditions.</p>
+        </div>
+
+        <div class="card tech reveal">
+          <div class="badge"><span class="pulse"></span> Battery & BMS</div>
+          <h3>Smart storage & safety</h3>
+          <p>Battery management for safe charging/discharging, thermal monitoring, and reliability.</p>
+        </div>
+
+        <div class="card tech reveal">
+          <div class="badge"><span class="pulse"></span> Telemetry</div>
+          <h3>Live vehicle data</h3>
+          <p>Speed, power draw, temps, and efficiency—tracked and visualized for better decisions.</p>
+        </div>
+      </div>
+
+      <div class="callout reveal">
+        <div>
+          <div class="title">Want to support the build?</div>
+          <div class="sub">Sponsorships empower us to design, build, and represent PEI on the international stage.</div>
+        </div>
+        <a class="btn primary" href="sponsors.html">See Sponsorship Tiers</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <div>© <span id="year"></span> UPEI Solar Car Team</div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="team.html">Team</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
